@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road trip en Islande - TripPlanner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="liste.html" class="nav-brand">
+                <i class="fa-solid fa-compass"></i> TripPlanner
+            </a>
+            <div class="nav-links">
+                <a href="liste.html">Accueil</a>
+                <a href="form.html">Nouveau voyage</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="trip-card">
+            <div class="trip-header">
+                <h1>Road trip en Islande</h1>
+                <div class="trip-meta">
+                    <span class="badge ete">Été</span>
+                    <span><i class="fa-solid fa-wallet"></i> Budget estimé : <strong>1850 €</strong></span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Description</h2>
+                <p class="description">
+                    Un itinéraire inoubliable le long de la Route 1 entre cascades majestueuses, plages de sable noir
+                    et sources chaudes naturelles. Idéal pour les amateurs de grands espaces et de paysages volcaniques.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>Étapes de l'itinéraire</h2>
+                <ul class="steps-list">
+                    <li>
+                        <span class="step-destination">Reykjavík</span>
+                        <span class="step-duration"><i class="fa-regular fa-calendar"></i> 2 jours</span>
+                    </li>
+                    <li>
+                        <span class="step-destination">Cercle d'Or</span>
+                        <span class="step-duration"><i class="fa-regular fa-calendar"></i> 1 jour</span>
+                    </li>
+                    <li>
+                        <span class="step-destination">Vík í Mýrdal</span>
+                        <span class="step-duration"><i class="fa-regular fa-calendar"></i> 2 jours</span>
+                    </li>
+                    <li>
+                        <span class="step-destination">Lagune glaciaire de Jökulsárlón</span>
+                        <span class="step-duration"><i class="fa-regular fa-calendar"></i> 2 jours</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="actions">
+                <a href="liste.html" class="btn btn-secondary">← Retour</a>
+                <a href="form.html" class="btn btn-warning">Modifier</a>
+                <a href="#" class="btn btn-danger"
+                    onclick="return confirm('Êtes-vous sûr de vouloir supprimer ce voyage ?')">Supprimer</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TripPlanner - Planificateur d'itinéraires de voyage</p>
+    </footer>
+</body>
+
+</html>
