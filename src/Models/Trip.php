@@ -105,4 +105,24 @@ class Trip extends Database
 
 		return $queryExecute->execute();
 	}
+
+    public function updtate()
+	{
+		$queryExecute = $this->db->prepare("UPDATE trips SET ");
+
+		$queryExecute->bindValue(':title', $this->title, PDO::PARAM_STR);
+		$queryExecute->bindValue(':description', $this->description, PDO::PARAM_STR);
+		$queryExecute->bindValue(':season', $this->season, PDO::PARAM_STR);
+		$queryExecute->bindValue(':budget', $this->budget, PDO::PARAM_INT);
+
+		return $queryExecute->execute();
+	}
+
+	function delete() {
+		$queryExecute = $this->db->prepare("DELETE FROM trips WHERE id = :id");
+
+		$queryExecute->bindValue(':id', $this->id, PDO::PARAM_INT);
+
+		return $queryExecute->execute();
+	}
 }

@@ -8,7 +8,6 @@ $error = [];
 if (isset($_GET['id'])) {
     try {
         $trip->setId($_GET['id']);
-        $step->setId($_GET['id']);
     } catch (\Exception $e) {
         $error['id'] = $e->getMessage();
     }
@@ -36,19 +35,8 @@ if (isset($_GET['id'])) {
 		$error['budget'] = $e->getMessage();
 	}
 
-	try {
-		$trip->setDestination($_POST['destination']);
-	} catch (\Exception $e) {
-		$error['destination'] = $e->getMessage();
-	}
-	try {
-		$trip->setDuration($_POST['duration']);
-	} catch (\Exception $e) {
-		$error['duration'] = $e->getMessage();
-	}
-
 	if (empty($error)) {
-		if ($trip->register() && $step->register()) {
+		if ($trip->create()) {
 			redirectTo('/');
 		} else {
 			$error['global'] = 'Echec de l\'enregistrement';

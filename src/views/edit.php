@@ -1,7 +1,7 @@
 <?php ob_start() ?>
 
 <div class="form-card">
-    <h1>Nouveau voyage</h1>
+    <h1>Modifier le voyage</h1>
     <form action="#" method="POST">
         <div class="form-group">
             <label for="title">Titre du voyage <span>*</span></label>

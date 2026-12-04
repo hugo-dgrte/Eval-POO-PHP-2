@@ -13,7 +13,7 @@
             <label for="description">Description <span>*</span></label>
             <textarea id="description" name="description" required
                 placeholder="Présentez l'ambiance et les points forts du voyage..." value="<?= isset($_POST['description']) ? $_POST['description'] : ''?>"></textarea>
-				<span class="error"><?= isset($error['description']) ? $error['description'] : ''?></span>
+			<span class="error"><?= isset($error['description']) ? $error['description'] : ''?></span>
         </div>
         <div class="form-row">
             <div class="form-group">
